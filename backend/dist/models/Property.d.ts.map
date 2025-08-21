@@ -1,0 +1,1 @@
+{"version":3,"file":"Property.d.ts","sourceRoot":"","sources":["../../src/models/Property.ts"],"names":[],"mappings":"AAAA,OAAO,QAAQ,EAAE,EAAU,QAAQ,EAAE,MAAM,UAAU,CAAC;AACtD,OAAO,EAAE,QAAQ,IAAI,SAAS,EAAE,MAAM,UAAU,CAAC;AAEjD,MAAM,WAAW,gBAAiB,SAAQ,IAAI,CAAC,SAAS,EAAE,KAAK,CAAC,EAAE,QAAQ;CAAG;AAyM7E,eAAO,MAAM,QAAQ;;;;OAA+D,CAAC;AACrF,eAAe,QAAQ,CAAC"}
